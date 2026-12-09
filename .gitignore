@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+# next
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+# env — gizli anahtarlar asla commitlenmez
+.env*
+!.env.example
+# local dev store & uploads (gerçek müşteri verisi içerebilir)
+.data/
+# misc
+.DS_Store
+npm-debug.log*
+coverage/
+.netlify/
+# yerel Claude/editör ayarları
+.claude/settings.local.json

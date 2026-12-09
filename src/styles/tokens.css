@@ -1,0 +1,92 @@
+/* ─────────────────────────────────────────────────────────────
+   KIRILIM STUDIO — tasarım token'ları
+   Renk oranları: %65 Ivory · %25 Carbon · %5 Mineral · %3 Amber · %2 Cobalt
+   ───────────────────────────────────────────────────────────── */
+:root {
+  /* Renkler */
+  --c-ivory: #f0eee8;
+  --c-carbon: #20211f;
+  --c-mineral: #b7b3aa;
+  --c-amber: #713e29;
+  --c-cobalt: #293e68;
+  --c-white: #ffffff;
+
+  /* Türetilmiş tonlar (yalnızca token üzerinden) */
+  --c-ivory-deep: #e7e4dc;
+  --c-ivory-shade: #dedad0;
+  --c-carbon-soft: #4a4b47;
+  --c-carbon-muted: #6b6a64; /* ivory üzerinde AA kontrastı: 5.1:1 */
+  --c-line: rgba(32, 33, 31, 0.14);
+  --c-line-strong: rgba(32, 33, 31, 0.32);
+  --c-line-inverse: rgba(240, 238, 232, 0.18);
+  --c-focus: var(--c-cobalt);
+  --c-danger: #8a2b1d;
+  --c-success: #2f5a3a;
+
+  /* Anlamsal */
+  --bg: var(--c-ivory);
+  --fg: var(--c-carbon);
+  --fg-muted: var(--c-carbon-muted);
+  --surface: var(--c-ivory-deep);
+
+  /* Tipografi */
+  --font-display: var(--ff-bodoni), "Cormorant Garamond", Georgia, serif;
+  --font-serif-alt: var(--ff-cormorant), Georgia, serif;
+  --font-sans: var(--ff-manrope), "Helvetica Neue", Arial, sans-serif;
+  --font-mono: var(--ff-plex-mono), ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  --fs-hero: clamp(3rem, 1.6rem + 5.6vw, 7rem); /* 48 → 112 px */
+  --fs-display-l: clamp(2.5rem, 1.6rem + 3.4vw, 4.75rem);
+  --fs-display-m: clamp(2rem, 1.5rem + 2vw, 3.25rem);
+  --fs-display-s: clamp(1.5rem, 1.2rem + 1.1vw, 2.125rem);
+  --fs-body-l: clamp(1rem, 0.95rem + 0.2vw, 1.0625rem); /* 16–17 */
+  --fs-body: 0.9375rem; /* 15 */
+  --fs-small: 0.8125rem; /* 13 */
+  --fs-micro: 0.6875rem; /* 11 */
+
+  --lh-tight: 1.02;
+  --lh-display: 1.08;
+  --lh-body: 1.6;
+  --tracking-wide: 0.12em;
+  --tracking-logo: 0.34em;
+
+  /* Izgara ve boşluk */
+  --gutter: clamp(20px, 4.5vw, 80px);
+  --col-gap: clamp(12px, 1.6vw, 24px);
+  --max-w: 1680px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --space-10: clamp(96px, 10vw, 160px);
+  --section: clamp(80px, 9vw, 152px);
+
+  --radius: 0px;
+  --radius-s: 2px;
+
+  /* Hareket */
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-1: 200ms;
+  --dur-2: 360ms;
+  --dur-3: 600ms;
+
+  --header-h: 68px;
+  --z-header: 40;
+  --z-cookie: 50;
+  --z-drawer: 60;
+  --z-toast: 80;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-1: 0ms;
+    --dur-2: 0ms;
+    --dur-3: 0ms;
+  }
+}
